@@ -14,4 +14,3 @@ C# & .NET Developer in the making | Focused on Backend Architecture, clean code,
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=HenC1709&theme=dark&date_format=n%2Fj%5B%2FY%5D)](https://git.io/streak-stats)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=HenC1709)](https://github.com/anuraghazra/github-readme-stats)
