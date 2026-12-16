@@ -3,7 +3,7 @@
 
 C# & .NET Developer in the making | Focused on Backend Architecture, clean code, and logic-driven solutions.
 
-* Techstack: `C#`, `.NET`, `.JS`, `CSS3`, `HTML5`, `REACT`.
+* Techstack: `C#`, `.NET`, `.JavaScript`, `CSS3`, `HTML5`, `REACT`.
 
 # Proyecto destacado
 **[StockFlow](https://github.com/HenC1709/Inventario)**: inventario y ventas de escritorio para Windows.
