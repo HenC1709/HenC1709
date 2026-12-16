@@ -3,7 +3,11 @@
 
 C# & .NET Developer in the making | Focused on Backend Architecture, clean code, and logic-driven solutions.
 
-* Techstack: `C#`, `.NET`, `.JS`, `CSS3`, `HTML5`, `REACT`. 
+* Techstack: `C#`, `.NET`, `.JS`, `CSS3`, `HTML5`, `REACT`.
+
+# Proyecto destacado
+**[StockFlow](https://github.com/HenC1709/Inventario)**: inventario y ventas de escritorio para Windows.
+C# · .NET 10 · WPF · SQLite · Clean Architecture + MVVM. Roles, crédito propio y auditoría por empleado.
 
 ## 🔗 Links
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/henry-orlando-rodriguez-cuellar-1669183b1/)
